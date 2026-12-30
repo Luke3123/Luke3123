@@ -19,6 +19,7 @@
 <h3>🌐 Vamos conversar</h3>
 
 <a href="https://github.com/Luke3123"><img src="https://skillicons.dev/icons?i=github" width="36" alt="GitHub"></a>
+<a href="https://www.instagram.com/lukasscruzz/"><img src="https://skillicons.dev/icons?i=instagram" width="36" alt="Instagram"></a>
 
 <h3>🧑‍💻 Sobre mim</h3>
 
