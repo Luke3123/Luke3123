@@ -47,3 +47,4 @@ Meus projetos estão em português e inglês, e cada um explica como rodar e tes
 | [web-calculator](https://github.com/Luke3123/web-calculator) | JavaScript | Calculadora com histórico e temas |
 | [kanban](https://github.com/Luke3123/kanban) | JavaScript | Quadro com login e arrastar e soltar |
 | [realtime-chat](https://github.com/Luke3123/realtime-chat) | JavaScript | Chat com WebSocket e grupos |
+| [pomodoro-timer](https://github.com/Luke3123/pomodoro-timer) | JavaScript | Cronômetro de foco com pausas |
