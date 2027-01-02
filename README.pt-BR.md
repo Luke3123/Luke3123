@@ -48,3 +48,4 @@ Meus projetos estão em português e inglês, e cada um explica como rodar e tes
 | [kanban](https://github.com/lukasscruzz/kanban) | JavaScript | Quadro com login e arrastar e soltar |
 | [realtime-chat](https://github.com/lukasscruzz/realtime-chat) | JavaScript | Chat com WebSocket e grupos |
 | [pomodoro-timer](https://github.com/lukasscruzz/pomodoro-timer) | JavaScript | Cronômetro de foco com pausas |
+| [text-diff](https://github.com/lukasscruzz/text-diff) | C++ | Compara dois arquivos de texto linha por linha |

@@ -48,3 +48,4 @@ My projects are in English and Portuguese, and each one explains how to run and 
 | [kanban](https://github.com/lukasscruzz/kanban) | JavaScript | Board with login and drag and drop |
 | [realtime-chat](https://github.com/lukasscruzz/realtime-chat) | JavaScript | Chat with WebSocket and groups |
 | [pomodoro-timer](https://github.com/lukasscruzz/pomodoro-timer) | JavaScript | Focus timer with breaks |
+| [text-diff](https://github.com/lukasscruzz/text-diff) | C++ | Compares two text files line by line |
